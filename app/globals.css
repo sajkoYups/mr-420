@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand Colors - Teal Palette */
+  --teal-primary: #047473;
+  --teal-secondary: #008F70;
+  --teal-accent: #00A86A;
+  
+  /* Brand Colors - Purple Palette */
+  --purple-1: #78318F;
+  --purple-2: #8E3B96;
+  --purple-3: #A64798;
+  
+  /* Brand Colors - Orange Palette */
+  --orange-1: #F06841;
+  --orange-2: #F79230;
+  --orange-3: #FBB015;
+  
+  /* Neutral Base */
+  --rich-black: #000000;
+  --white: #ffffff;
+  
+  /* Background and Foreground */
+  --background: var(--rich-black);
+  --foreground: var(--white);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-poppins);
+  
+  /* Brand Color Variables */
+  --color-teal-primary: var(--teal-primary);
+  --color-teal-secondary: var(--teal-secondary);
+  --color-teal-accent: var(--teal-accent);
+  --color-purple-1: var(--purple-1);
+  --color-purple-2: var(--purple-2);
+  --color-purple-3: var(--purple-3);
+  --color-orange-1: var(--orange-1);
+  --color-orange-2: var(--orange-2);
+  --color-orange-3: var(--orange-3);
+  --color-rich-black: var(--rich-black);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--rich-black);
+  color: var(--white);
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.font-poppins {
+  font-family: var(--font-poppins), sans-serif;
 }
